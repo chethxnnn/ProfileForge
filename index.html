@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="en" data-color-scheme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProfileForge - Create Amazing GitHub Profiles</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <i class="fas fa-code-branch"></i>
+                <span>ProfileForge</span>
+            </div>
+            <nav class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link">Home</a>
+                <a href="#education" class="nav-link">Learn</a>
+                <a href="#profile-lab" class="nav-link">ProfileLab</a>
+                <a href="#profile-kart" class="nav-link">ProfileKart</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#about" class="nav-link">About</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-bg">
+            <div class="particles" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                Create <span class="gradient-text">Stunning</span><br>
+                GitHub Profiles
+            </h1>
+            <p class="hero-subtitle">
+                Build beautiful, interactive GitHub profile READMEs with our AI-powered template creator. 
+                Join thousands of developers showcasing their work in style.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn--primary btn--lg hero-cta" data-scroll-to="profile-lab">
+                    <i class="fas fa-rocket"></i>
+                    Start Creating
+                </button>
+                <button class="btn btn--outline btn--lg" data-scroll-to="profile-kart">
+                    <i class="fas fa-gallery-thumbnails"></i>
+                    Browse Templates
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="12500+">0</span>
+                    <span class="stat-label">Profiles Created</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="85+">0</span>
+                    <span class="stat-label">Templates</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="98%">0</span>
+                    <span class="stat-label">Satisfaction</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Learn About GitHub Profiles</h2>
+                <p>Master the art of showcasing your developer identity</p>
+            </div>
+
+            <div class="education-grid">
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>What is a GitHub Profile Dashboard?</h3>
+                    <p>Your GitHub profile README is a special repository that showcases who you are as a developer. It's the first thing people see when they visit your GitHub profile, making it your digital business card in the coding world.</p>
+                    <ul>
+                        <li><strong>Digital Identity:</strong> Showcase your personality and skills</li>
+                        <li><strong>First Impression:</strong> Make a lasting impact on visitors</li>
+                        <li><strong>Professional Branding:</strong> Stand out to recruiters and collaborators</li>
+                        <li><strong>Community Connection:</strong> Connect with other developers</li>
+                    </ul>
+                </div>
+
+                <div class="education-card">
+                    <div class="education-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h3>Why It Matters</h3>
+                    <p>A well-crafted profile can help you stand out to recruiters, collaborators, and the developer community. It showcases your skills, projects, and personality beyond just your code repositories.</p>
+                    <div class="comparison">
+                        <div class="comparison-item good">
+                            <h4><i class="fas fa-check-circle"></i> Great Profiles</h4>
+                            <ul>
+                                <li>Clear personal branding</li>
+                                <li>Showcased projects</li>
+                                <li>Interactive elements</li>
+                                <li>Professional appearance</li>
+                            </ul>
+                        </div>
+                        <div class="comparison-item bad">
+                            <h4><i class="fas fa-times-circle"></i> Poor Profiles</h4>
+                            <ul>
+                                <li>Empty or generic content</li>
+                                <li>No project highlights</li>
+                                <li>Outdated information</li>
+                                <li>Unprofessional tone</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="how-to-use">
+                <h3>How to Use Your Generated Template</h3>
+                <div class="steps-grid">
+                    <div class="step-item">
+                        <div class="step-number">1</div>
+                        <h4>Generate Your Template</h4>
+                        <p>Use ProfileForge to create your perfect GitHub profile template with our interactive ProfileLab.</p>
+                        <div class="step-tip">💡 Take your time with each step - the AI will help enhance your content!</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">2</div>
+                        <h4>Copy the Markdown</h4>
+                        <p>Once generated, copy the markdown code from the preview section.</p>
+                        <div class="step-tip">💡 Use the copy button for error-free copying.</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">3</div>
+                        <h4>Create Profile Repository</h4>
+                        <p>Go to GitHub and create a new repository with the same name as your username.</p>
+                        <div class="step-tip">💡 Make sure the repository is public and initialize it with a README.</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">4</div>
+                        <h4>Add Your Content</h4>
+                        <p>Edit the README.md file in your profile repository and paste your generated template.</p>
+                        <div class="step-tip">💡 You can preview the changes before committing.</div>
+                    </div>
+                    <div class="step-item">
+                        <div class="step-number">5</div>
+                        <h4>Commit and Enjoy</h4>
+                        <p>Commit your changes and visit your GitHub profile to see your new awesome profile!</p>
+                        <div class="step-tip">💡 It may take a few minutes for changes to appear on your profile.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ProfileLab Section -->
+    <section id="profile-lab" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>ProfileLab</h2>
+                <p>Your AI-powered journey to the perfect GitHub profile</p>
+            </div>
+
+            <!-- Progress Indicator -->
+            <div class="progress-indicator" id="progressIndicator">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-icon"><i class="fas fa-play"></i></div>
+                    <span>Welcome</span>
+                </div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-icon"><i class="fas fa-user"></i></div>
+                    <span>Basic Info</span>
+                </div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-icon"><i class="fas fa-code"></i></div>
+                    <span>Skills</span>
+                </div>
+                <div class="progress-step" data-step="4">
+                    <div class="step-icon"><i class="fas fa-link"></i></div>
+                    <span>Social Links</span>
+                </div>
+                <div class="progress-step" data-step="5">
+                    <div class="step-icon"><i class="fas fa-palette"></i></div>
+                    <span>Customize</span>
+                </div>
+                <div class="progress-step" data-step="6">
+                    <div class="step-icon"><i class="fas fa-magic"></i></div>
+                    <span>AI Enhancement</span>
+                </div>
+                <div class="progress-step" data-step="7">
+                    <div class="step-icon"><i class="fas fa-eye"></i></div>
+                    <span>Preview</span>
+                </div>
+                <div class="progress-line"></div>
+            </div>
+
+            <!-- Wizard Steps -->
+            <div class="wizard-container">
+                <!-- Step 1: Welcome -->
+                <div class="wizard-step active" id="step1">
+                    <div class="step-content">
+                        <div class="welcome-animation">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3>Welcome to ProfileLab!</h3>
+                        <p>Let's create an amazing GitHub profile that showcases your unique personality and skills. This AI-powered journey will take just a few minutes!</p>
+                        <div class="step-actions">
+                            <button class="btn btn--primary btn--lg" onclick="nextStep()">
+                                Let's Begin! <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 2: Basic Info -->
+                <div class="wizard-step" id="step2">
+                    <div class="step-content">
+                        <h3>Tell us about yourself</h3>
+                        <p>Let's start with the basics</p>
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="userName" placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Professional Title *</label>
+                                <input type="text" class="form-control" id="userTitle" placeholder="Full Stack Developer">
+                            </div>
+                            <div class="form-group form-group--full">
+                                <label class="form-label">Bio / Description</label>
+                                <div class="ai-input-container">
+                                    <textarea class="form-control" id="userBio" rows="3" placeholder="Passionate developer who loves creating innovative solutions..."></textarea>
+                                    <button class="btn btn--ai" onclick="showAIAssistant('bio')">
+                                        <i class="fas fa-magic"></i> AI Assistant
+                                    </button>
+                                </div>
+                                <small class="form-help">💡 Use the AI Assistant to generate a compelling bio based on your skills and interests</small>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button class="btn btn--outline" onclick="prevStep()">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button class="btn btn--primary" onclick="nextStep()">
+                                Continue <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 3: Skills -->
+                <div class="wizard-step" id="step3">
+                    <div class="step-content">
+                        <h3>Showcase your skills</h3>
+                        <p>Select the technologies and skills you work with</p>
+                        <div class="skills-container">
+                            <div class="skill-categories" id="skillCategories"></div>
+                            <div class="selected-skills">
+                                <h4>Selected Skills</h4>
+                                <div class="selected-skills-list" id="selectedSkills"></div>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button class="btn btn--outline" onclick="prevStep()">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button class="btn btn--primary" onclick="nextStep()">
+                                Continue <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 4: Social Links -->
+                <div class="wizard-step" id="step4">
+                    <div class="step-content">
+                        <h3>Connect your social presence</h3>
+                        <p>Add your social media and portfolio links</p>
+                        <div class="social-links-form" id="socialLinksForm"></div>
+                        <div class="step-actions">
+                            <button class="btn btn--outline" onclick="prevStep()">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button class="btn btn--primary" onclick="nextStep()">
+                                Continue <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 5: Customization -->
+                <div class="wizard-step" id="step5">
+                    <div class="step-content">
+                        <h3>Customize your style</h3>
+                        <p>Choose a theme and layout that represents you</p>
+                        <div class="customization-options">
+                            <div class="theme-selector">
+                                <h4>Choose a Theme</h4>
+                                <div class="theme-grid" id="themeGrid"></div>
+                            </div>
+                            <div class="layout-options">
+                                <h4>Profile Layout</h4>
+                                <div class="layout-grid">
+                                    <div class="layout-option active" data-layout="standard">
+                                        <div class="layout-preview">
+                                            <div class="layout-bars">
+                                                <div class="bar bar-1"></div>
+                                                <div class="bar bar-2"></div>
+                                                <div class="bar bar-3"></div>
+                                            </div>
+                                        </div>
+                                        <span>Standard</span>
+                                    </div>
+                                    <div class="layout-option" data-layout="creative">
+                                        <div class="layout-preview">
+                                            <div class="layout-bars creative">
+                                                <div class="bar bar-1"></div>
+                                                <div class="bar bar-2"></div>
+                                                <div class="bar bar-3"></div>
+                                            </div>
+                                        </div>
+                                        <span>Creative</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="step-actions">
+                            <button class="btn btn--outline" onclick="prevStep()">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button class="btn btn--primary" onclick="nextStep()">
+                                Continue <i class="fas fa-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Step 6: AI Enhancement -->
+                <div class="wizard-step" id="step6">
+                    <div class="step-content">
+                        <h3>AI is forging your perfect profile...</h3>
+                        <div class="forging-animation" id="forgingAnimation">
+                            <div class="forge-container">
+                                <div class="anvil">⚒️</div>
+                                <div class="sparks">✨</div>
+                                <div class="hammer">🔨</div>
+                            </div>
+                            <div class="forging-status" id="forgingStatus">
+                                ⚒️ Heating up the forge...
+                            </div>
+                        </div>
+                        <div class="forging-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill" id="forgingProgress"></div>
+                            </div>
+                        </div>
+                        <p class="forging-description">Our AI is analyzing your information and crafting a personalized, professional profile that showcases your unique skills and personality.</p>
+                    </div>
+                </div>
+
+                <!-- Step 7: Preview -->
+                <div class="wizard-step" id="step7">
+                    <div class="step-content">
+                        <h3>Your profile is ready! 🎉</h3>
+                        <p>Here's a preview of your amazing GitHub profile</p>
+                        <div class="preview-container">
+                            <div class="preview-content" id="profilePreview"></div>
+                        </div>
+                        <div class="step-actions">
+                            <button class="btn btn--outline" onclick="prevStep()">
+                                <i class="fas fa-arrow-left"></i> Back
+                            </button>
+                            <button class="btn btn--primary" onclick="copyMarkdown()">
+                                <i class="fas fa-copy"></i> Copy Markdown
+                            </button>
+                            <button class="btn btn--primary" onclick="downloadMarkdown()">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                            <button class="btn btn--secondary" onclick="showSubmitTemplate()">
+                                <i class="fas fa-share"></i> Submit to Gallery
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ProfileKart Section -->
+    <section id="profile-kart" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>ProfileKart</h2>
+                <p>Discover templates created by the community and our curated collection</p>
+            </div>
+
+            <!-- Filter Bar -->
+            <div class="filter-bar">
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-category="all">All Templates</button>
+                    <button class="filter-tab" data-category="Developer">Developer</button>
+                    <button class="filter-tab" data-category="Designer">Designer</button>
+                    <button class="filter-tab" data-category="Professional">Professional</button>
+                    <button class="filter-tab" data-category="Data Science">Data Science</button>
+                    <button class="filter-tab" data-category="Gaming">Gaming</button>
+                    <button class="filter-tab" data-category="Community">Community</button>
+                </div>
+                <div class="filter-actions">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search templates..." id="templateSearch">
+                    </div>
+                    <button class="btn btn--outline" onclick="showAddTemplate()">
+                        <i class="fas fa-plus"></i> Add Template
+                    </button>
+                </div>
+            </div>
+
+            <!-- Templates Grid -->
+            <div class="templates-grid" id="templatesGrid"></div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Community Reviews</h2>
+                <p>See what developers are saying about ProfileForge</p>
+            </div>
+
+            <div class="reviews-stats">
+                <div class="review-summary">
+                    <div class="average-rating">
+                        <span class="rating-number" id="averageRating">4.8</span>
+                        <div class="stars" id="averageStars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="review-count" id="totalReviews">Based on 156 reviews</span>
+                    </div>
+                </div>
+                <button class="btn btn--primary" onclick="showReviewForm()">
+                    <i class="fas fa-star"></i> Write a Review
+                </button>
+            </div>
+
+            <div class="reviews-grid" id="reviewsGrid"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>Meet the creator behind ProfileForge</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-card">
+                    <div class="about-avatar">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <div class="about-info">
+                        <h3>Chethan P</h3>
+                        <p class="about-title">Creator</p>
+                        <p class="about-description">
+                            Passionate about creating tools that help developers showcase their work and connect with the community. 
+                            ProfileForge was born from the idea that every developer deserves a stunning GitHub profile.
+                        </p>
+                        <div class="about-links">
+                            <a href="mailto:chethanlucky3214@gmail.com" class="about-link" target="_blank">
+                                <i class="fas fa-envelope"></i>
+                                chethanlucky3214@gmail.com
+                            </a>
+                            <a href="https://github.com/chethxnnn" class="about-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                github.com/chethxnnn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Assistant Modal -->
+    <div class="modal hidden" id="aiAssistantModal">
+        <div class="modal-backdrop" onclick="closeAIAssistant()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-magic"></i> AI Assistant</h3>
+                <button class="modal-close" onclick="closeAIAssistant()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="ai-form">
+                    <label class="form-label">Describe what you want in your bio:</label>
+                    <textarea class="form-control" id="aiPrompt" rows="3" placeholder="E.g., Professional software engineer specializing in React and Node.js, passionate about open source, enjoys hiking and photography"></textarea>
+                    <div class="ai-suggestions">
+                        <h4>Quick Suggestions:</h4>
+                        <div class="suggestion-tags">
+                            <span class="suggestion-tag" onclick="addSuggestion('passionate about technology')">passionate about technology</span>
+                            <span class="suggestion-tag" onclick="addSuggestion('open source contributor')">open source contributor</span>
+                            <span class="suggestion-tag" onclick="addSuggestion('problem solver')">problem solver</span>
+                            <span class="suggestion-tag" onclick="addSuggestion('continuous learner')">continuous learner</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-result hidden" id="aiResult">
+                    <h4>Generated Bio:</h4>
+                    <div class="generated-content" id="generatedContent"></div>
+                </div>
+                <div class="ai-loading hidden" id="aiLoading">
+                    <div class="loading-spinner"></div>
+                    <p>Generating your bio...</p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--outline" onclick="closeAIAssistant()">Cancel</button>
+                <button class="btn btn--primary" id="generateBtn" onclick="generateAIContent()">
+                    <i class="fas fa-magic"></i> Generate
+                </button>
+                <button class="btn btn--primary hidden" id="useGeneratedBtn" onclick="useGeneratedContent()">
+                    <i class="fas fa-check"></i> Use This
+                </button>
+                <button class="btn btn--secondary hidden" id="regenerateBtn" onclick="generateAIContent()">
+                    <i class="fas fa-redo"></i> Regenerate
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Template Preview Modal -->
+    <div class="modal hidden" id="templateModal">
+        <div class="modal-backdrop" onclick="closeModal()"></div>
+        <div class="modal-content large">
+            <div class="modal-header">
+                <h3 id="modalTitle">Template Preview</h3>
+                <button class="modal-close" onclick="closeModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="template-preview-container">
+                    <div class="github-preview" id="githubPreview"></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--outline" onclick="closeModal()">Cancel</button>
+                <button class="btn btn--primary" id="useTemplateBtn">
+                    <i class="fas fa-edit"></i> Edit Template
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Template Submission Modal -->
+    <div class="modal hidden" id="submitTemplateModal">
+        <div class="modal-backdrop" onclick="closeSubmitTemplate()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-share"></i> Submit Template to Gallery</h3>
+                <button class="modal-close" onclick="closeSubmitTemplate()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form class="submission-form">
+                    <div class="form-group">
+                        <label class="form-label">Template Name *</label>
+                        <input type="text" class="form-control" id="templateName" placeholder="My Awesome Profile">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Category *</label>
+                        <select class="form-control" id="templateCategory">
+                            <option value="Developer">Developer</option>
+                            <option value="Designer">Designer</option>
+                            <option value="Student">Student</option>
+                            <option value="Data Science">Data Science</option>
+                            <option value="Gaming">Gaming</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Description *</label>
+                        <textarea class="form-control" id="templateDescription" rows="3" placeholder="Brief description of your template"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="contributorName" placeholder="Your name (optional)">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Tags</label>
+                        <input type="text" class="form-control" id="templateTags" placeholder="e.g., React, Professional, Creative (comma separated)">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--outline" onclick="closeSubmitTemplate()">Cancel</button>
+                <button class="btn btn--primary" onclick="submitTemplate()">
+                    <i class="fas fa-paper-plane"></i> Submit Template
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Add Template Modal -->
+    <div class="modal hidden" id="addTemplateModal">
+        <div class="modal-backdrop" onclick="closeAddTemplate()"></div>
+        <div class="modal-content large">
+            <div class="modal-header">
+                <h3><i class="fas fa-plus"></i> Add Your Template</h3>
+                <button class="modal-close" onclick="closeAddTemplate()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="add-template-instructions">
+                    <h4>How to Add Your GitHub Profile Template</h4>
+                    <div class="instruction-steps">
+                        <div class="instruction-step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h5>Access Your GitHub Profile Repository</h5>
+                                <p>Go to GitHub.com and navigate to your profile repository (github.com/yourusername/yourusername)</p>
+                                <div class="step-visual">📱 Screenshot: GitHub profile page with repository link highlighted</div>
+                            </div>
+                        </div>
+                        <div class="instruction-step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h5>Find Your README File</h5>
+                                <p>Click on the README.md file in your repository to view your current profile</p>
+                                <div class="step-visual">📄 Screenshot: Repository file list with README.md highlighted</div>
+                            </div>
+                        </div>
+                        <div class="instruction-step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h5>Copy Your README Content</h5>
+                                <p>Click the 'Raw' button and copy all the markdown content from your README file</p>
+                                <div class="step-visual">📋 Screenshot: Raw view of README with copy button</div>
+                            </div>
+                        </div>
+                        <div class="instruction-step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h5>Submit Your Template</h5>
+                                <p>Use the form below to submit your README content and template details</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="tips-section">
+                        <h4>💡 Tips for Success</h4>
+                        <ul>
+                            <li>Make sure your README is public and well-formatted</li>
+                            <li>Include clear descriptions and good documentation</li>
+                            <li>Test your README by viewing it on your GitHub profile first</li>
+                            <li>Consider adding screenshots or GIFs to make it more engaging</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <form class="add-template-form">
+                    <div class="form-group">
+                        <label class="form-label">Template Name *</label>
+                        <input type="text" class="form-control" id="addTemplateName" placeholder="Enter template name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Category *</label>
+                        <select class="form-control" id="addTemplateCategory">
+                            <option value="Developer">Developer</option>
+                            <option value="Designer">Designer</option>
+                            <option value="Student">Student</option>
+                            <option value="Data Science">Data Science</option>
+                            <option value="Gaming">Gaming</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Markdown Content *</label>
+                        <textarea class="form-control" id="addTemplateMarkdown" rows="8" placeholder="Paste your README.md content here..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Description *</label>
+                        <textarea class="form-control" id="addTemplateDescription" rows="3" placeholder="Describe your template"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control" id="addContributorName" placeholder="Your name">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--outline" onclick="closeAddTemplate()">Cancel</button>
+                <button class="btn btn--primary" onclick="submitCommunityTemplate()">
+                    <i class="fas fa-paper-plane"></i> Submit Template
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Review Form Modal -->
+    <div class="modal hidden" id="reviewModal">
+        <div class="modal-backdrop" onclick="closeReviewForm()"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-star"></i> Write a Review</h3>
+                <button class="modal-close" onclick="closeReviewForm()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form class="review-form">
+                    <div class="form-group">
+                        <label class="form-label">Your Name *</label>
+                        <input type="text" class="form-control" id="reviewerName" placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Designation/Role</label>
+                        <input type="text" class="form-control" id="reviewerDesignation" placeholder="e.g., Frontend Developer, UI/UX Designer">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Rating *</label>
+                        <div class="rating-input" id="ratingInput">
+                            <i class="fas fa-star" data-rating="1"></i>
+                            <i class="fas fa-star" data-rating="2"></i>
+                            <i class="fas fa-star" data-rating="3"></i>
+                            <i class="fas fa-star" data-rating="4"></i>
+                            <i class="fas fa-star" data-rating="5"></i>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Your Review/Suggestion *</label>
+                        <textarea class="form-control" id="reviewMessage" rows="4" placeholder="Share your experience with ProfileForge..."></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--outline" onclick="closeReviewForm()">Cancel</button>
+                <button class="btn btn--primary" onclick="submitReview()">
+                    <i class="fas fa-paper-plane"></i> Submit Review
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Achievement Toast -->
+    <div class="achievement-toast hidden" id="achievementToast">
+        <div class="achievement-icon"></div>
+        <div class="achievement-content">
+            <h4></h4>
+            <p></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
